@@ -13704,7 +13704,6 @@
 ./poc/backup/veeam-backup-azure-panel_3.yaml
 ./poc/backup/veeam-backup-azure-panel_4.yaml
 ./poc/backup/veeam-backup-azure-panel_7.yaml
-./poc/backup/veeam-backup-gcp.yaml
 ./poc/backup/veeam-backup-manager-login_1.yaml
 ./poc/backup/veeam-backup-manager-login_2.yaml
 ./poc/backup/velero-backup-api-anonymous.yaml
@@ -15019,6 +15018,7 @@
 ./poc/cnvd/fanwei-Ecology-browser-sqli-CNVD-2023-12632.yaml
 ./poc/cnvd/h5s-video-platform-cnvd-2020-67113-unauth.yaml
 ./poc/cnvd/h5s-video-platform-cnvd-2020-67113-unauth.yml
+./poc/cnvd/joomla-cnvd-2019-34135-rce.yaml
 ./poc/cnvd/metinfo-lfi-cnvd-2018-13393.yaml
 ./poc/cnvd/ruijie-eweb-rce-cnvd-2021-09650.yaml
 ./poc/cnvd/ruijie-uac-cnvd-2021-14536.yaml
@@ -143021,6 +143021,7 @@
 ./poc/cve/CVE-2026-12689-profilegrid_user_profiles_groups_and_communities-079b5c51-1e59-400c-ad68-10dab1f105b3.yaml
 ./poc/cve/CVE-2026-12690-profilegrid_user_profiles_groups_and_communities-928352ea-f6ce-4bc7-8f0c-8e3c4d075a95.yaml
 ./poc/cve/CVE-2026-12695-miniorange_2_factor_authentication-f09d722e-e4eb-4d0b-844f-3a687eb454bf.yaml
+./poc/cve/CVE-2026-126988-contact_form_entries-b23ff2d7-abd2-403c-a9e0-1f3e1b2b1069.yaml
 ./poc/cve/CVE-2026-127002-rsvp-e2321240-d1cd-45ec-8389-0a158b12bd59.yaml
 ./poc/cve/CVE-2026-127003-rsvp-d738de6a-a76a-4b66-a59f-223e6561b500.yaml
 ./poc/cve/CVE-2026-127011-foxtool-07a99e43-77a1-4d29-a768-24ad776a8922.yaml
@@ -147942,6 +147943,7 @@
 ./poc/cve/CVE-2026-57707-simple_business_directory_pro-58754a10-1914-48ce-87b1-3ca566f4e894.yaml
 ./poc/cve/CVE-2026-57708-contact_form_entries-495804c2-1870-4d64-9a5a-166b01ed7b0e.yaml
 ./poc/cve/CVE-2026-57709-membership_for_woocommerce-0cee20a7-3730-4ee8-85db-79d9d2e9e4c4.yaml
+./poc/cve/CVE-2026-5771-loco_translate-f5bb1931-e593-48be-9ee1-aa08b2380535.yaml
 ./poc/cve/CVE-2026-57710-woowbot_pro_max-938b8a4f-96cf-488d-8fd9-116caa929ccf.yaml
 ./poc/cve/CVE-2026-57711-supportcandy-222fab17-65bf-43af-9a42-475fd2643a69.yaml
 ./poc/cve/CVE-2026-57713-events_manager-855f3030-3d0b-4886-8d40-a2245a787ab4.yaml
@@ -164540,9 +164542,6 @@
 ./poc/fuzz/ai-fuzz-oracle-oob.yaml
 ./poc/fuzz/ai-fuzz-postgresql-oob.yaml
 ./poc/fuzz/ai-fuzz-rce-php-injection.yaml
-./poc/fuzz/ai-fuzz-ssrf-dnslog.yaml
-./poc/fuzz/ai-fuzz-ssrf-header-injection.yaml
-./poc/fuzz/ai-fuzz-ssrf-localhost.yaml
 ./poc/fuzz/ai-fuzz-xp-cmdshell-oob.yaml
 ./poc/fuzz/ai-fuzz-xp-dirtree-oob.yaml
 ./poc/fuzz/ai-fuzz-xp-fileexist-oob.yaml
@@ -164634,8 +164633,6 @@
 ./poc/fuzz/rfi-fuzz.yaml
 ./poc/fuzz/simple-fuzzing-rce.yaml
 ./poc/fuzz/ssrf-fuzz_1.yaml
-./poc/fuzz/ssrf-fuzzer.yaml
-./poc/fuzz/ssrf_fuzz.yaml
 ./poc/fuzz/ssti-fuzz.yaml
 ./poc/fuzz/swagger-xss-fuzzing.yaml
 ./poc/fuzz/waf-fuzz.yaml
@@ -164656,7 +164653,6 @@
 ./poc/fuzz/xss-reflect-fuzzer-erickfernandox.yaml
 ./poc/fuzz/xss-reflect-preguicoso-fuzzer-erickfernandox.yaml
 ./poc/fuzz/xss_fuzzer.yaml
-./poc/fuzz/xxe-data-exf-fuzz-ssrf.yaml
 ./poc/fuzz/xxe-fuzzing-body.yaml
 ./poc/gcloud/CVE-2022-2412-nktagcloud-d0e2ae5c-685d-4cf0-91e2-2f8620b2eb6b.yaml
 ./poc/gcloud/CVE-2024-29773-print_google_cloud_print_gcp_woocommerce-b7e599b1-20fb-4260-bdc3-ef0653719b26.yaml
@@ -165056,6 +165052,7 @@
 ./poc/gcloud/springcloud-cve-2019-3799.yaml
 ./poc/gcloud/springcloud-cve-2019-3799.yml
 ./poc/gcloud/springcloud-function-spel-rce.yaml
+./poc/gcloud/veeam-backup-gcp.yaml
 ./poc/gcloud/veeam-backup-gcp_1.yaml
 ./poc/gcloud/veeam-backup-gcp_2.yaml
 ./poc/gcloud/vehiclemonitoringcloudplatform.yaml
@@ -169675,7 +169672,6 @@
 ./poc/joomla/freejoomlas.yaml
 ./poc/joomla/joomla!.yaml
 ./poc/joomla/joomla-3df6527a.yaml
-./poc/joomla/joomla-cnvd-2019-34135-rce.yaml
 ./poc/joomla/joomla-com-booking-component.yaml
 ./poc/joomla/joomla-com-fabrik-lfi-8370.yaml
 ./poc/joomla/joomla-com-fabrik-lfi-8370_2.yaml
@@ -207450,6 +207446,7 @@
 ./poc/other/contact_form_entries-8e175383-be6c-441b-a29a-02277c599ebb.yaml
 ./poc/other/contact_form_entries-901da3fd-930f-4253-978b-93e9b1d5e902.yaml
 ./poc/other/contact_form_entries-9e345e3a-a3d4-4533-b8bb-90795f991cbc.yaml
+./poc/other/contact_form_entries-b23ff2d7-abd2-403c-a9e0-1f3e1b2b1069.yaml
 ./poc/other/contact_form_entries-c4528b63-8d8e-44a4-a71f-2ad1636ac93c.yaml
 ./poc/other/contact_form_entries-cc1e9778-2860-4e3c-a2e4-28f10d585fed.yaml
 ./poc/other/contact_form_extender_for_divi_builder-7bbead7c-47b9-473f-b335-6fae4b5998d6.yaml
@@ -233366,6 +233363,7 @@
 ./poc/other/loco_translate-59a238fc-6385-4389-898a-c044177e1e81.yaml
 ./poc/other/loco_translate-6b83527a-aedd-4cc5-9416-1cbdfc2b8850.yaml
 ./poc/other/loco_translate-9571a2f3-d148-4e9b-8837-b8d212418613.yaml
+./poc/other/loco_translate-f5bb1931-e593-48be-9ee1-aa08b2380535.yaml
 ./poc/other/loco_translate-f9ff3058-a08c-40ed-b756-81e703b2277a.yaml
 ./poc/other/loco_translate-faa6c744-7586-47ee-b2ce-af972ee8b4f7.yaml
 ./poc/other/lodash.yaml
@@ -295484,6 +295482,9 @@
 ./poc/ssrf/WebSphere-SSRF.yaml
 ./poc/ssrf/Weblogic_SSRF漏洞_CVE-2014-4210.yaml
 ./poc/ssrf/Wehsphere-SSRF.yaml
+./poc/ssrf/ai-fuzz-ssrf-dnslog.yaml
+./poc/ssrf/ai-fuzz-ssrf-header-injection.yaml
+./poc/ssrf/ai-fuzz-ssrf-localhost.yaml
 ./poc/ssrf/ai-fuzz-ssrf-redirect.yaml
 ./poc/ssrf/ai-reverse-proxy-ssrf.yaml
 ./poc/ssrf/ai-ssrf-blind.yaml
@@ -295665,6 +295666,7 @@
 ./poc/ssrf/ssrf-dns-rebind.yaml
 ./poc/ssrf/ssrf-filestorage.yaml
 ./poc/ssrf/ssrf-fuzz.yaml
+./poc/ssrf/ssrf-fuzzer.yaml
 ./poc/ssrf/ssrf-header-injection.yaml
 ./poc/ssrf/ssrf-header.yaml
 ./poc/ssrf/ssrf-injection.yaml
@@ -295697,6 +295699,7 @@
 ./poc/ssrf/ssrfPost.yaml
 ./poc/ssrf/ssrfPost_1.yaml
 ./poc/ssrf/ssrf_1.yaml
+./poc/ssrf/ssrf_fuzz.yaml
 ./poc/ssrf/ssrf_nagli.yaml
 ./poc/ssrf/targa-camera-ssrf-10656.yaml
 ./poc/ssrf/targa-camera-ssrf-10657.yaml
@@ -295718,7 +295721,7 @@
 ./poc/ssrf/umbraco-base-ssrf.yaml
 ./poc/ssrf/umbraco-base-ssrf_1.yaml
 ./poc/ssrf/umbraco-base-ssrf_2_1.yaml
-./poc/ssrf/vmware-vcenter-ssrf.yaml
+./poc/ssrf/vmware-vcenter-ssrf-11051.yaml
 ./poc/ssrf/w3c-total-cache-ssrf-11077.yaml
 ./poc/ssrf/w3c-total-cache-ssrf-11078.yaml
 ./poc/ssrf/w3c-total-cache-ssrf-11079.yaml
@@ -295774,6 +295777,7 @@
 ./poc/ssrf/xmlrpc-pingback-ssrf.yaml
 ./poc/ssrf/xmlrpc-pingback-ssrf_1.yaml
 ./poc/ssrf/xmlrpc-pingback-ssrf_2_1.yaml
+./poc/ssrf/xxe-data-exf-fuzz-ssrf.yaml
 ./poc/ssrf/xxe-data-exf-query-ssrf.yaml
 ./poc/ssrf/xxe-data-exf-search-ssrf.yaml
 ./poc/ssrf/xxe-via-path-ssrf.yaml
@@ -298375,12 +298379,12 @@
 ./poc/vmware/vmware-vcenter-log4j-rce.yaml
 ./poc/vmware/vmware-vcenter-provider-logo-ssrf.yaml
 ./poc/vmware/vmware-vcenter-provider-logo-url-ssrf.yml
-./poc/vmware/vmware-vcenter-ssrf-11051.yaml
 ./poc/vmware/vmware-vcenter-ssrf-11051_1.yaml
 ./poc/vmware/vmware-vcenter-ssrf-11052.yaml
 ./poc/vmware/vmware-vcenter-ssrf-11052_1.yaml
 ./poc/vmware/vmware-vcenter-ssrf-11052_1_1_1.yaml
 ./poc/vmware/vmware-vcenter-ssrf-11053.yaml
+./poc/vmware/vmware-vcenter-ssrf.yaml
 ./poc/vmware/vmware-vcenter-unauthorized-rce-cve-2021-21972.yaml
 ./poc/vmware/vmware-vcenter-vib-readfile.yml
 ./poc/vmware/vmware-vcenter.yaml
