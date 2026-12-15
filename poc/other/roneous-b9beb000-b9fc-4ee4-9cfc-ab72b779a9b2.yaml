@@ -1,4 +1,4 @@
-id: roneous-cee5d8be-d122-46c5-9c1c-da595ce72179
+id: roneous-b9beb000-b9fc-4ee4-9cfc-ab72b779a9b2
 
 info:
   name: >
@@ -9,7 +9,7 @@ info:
     
   reference:
     - https://github.com/topscoder/nuclei-wordfence-cve
-    - https://www.wordfence.com/threat-intel/vulnerabilities/id/cee5d8be-d122-46c5-9c1c-da595ce72179?source=api-scan
+    - https://www.wordfence.com/threat-intel/vulnerabilities/id/b9beb000-b9fc-4ee4-9cfc-ab72b779a9b2?source=api-scan
   classification:
     cvss-metrics: 
     cvss-score: 

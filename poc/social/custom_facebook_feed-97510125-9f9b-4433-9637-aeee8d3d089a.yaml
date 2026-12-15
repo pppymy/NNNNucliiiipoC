@@ -1,15 +1,15 @@
-id: custom_facebook_feed-ae039144-2c02-4a00-9fff-f4e90a6a8236
+id: custom_facebook_feed-97510125-9f9b-4433-9637-aeee8d3d089a
 
 info:
   name: >
-    Smash Balloon Social Post Feed <= 4.9.0 - Authenticated (Contributor+) Stored Cross-Site Scripting via 'id' Shortcode Attribute
+    Smash Balloon Social Post Feed <= 4.9.0 - Authenticated (Contributor+) Stored Cross-Site Scripting via 'linktitlesize' Shortcode Attribute
   author: topscoder
   severity: low
   description: >
     
   reference:
     - https://github.com/topscoder/nuclei-wordfence-cve
-    - https://www.wordfence.com/threat-intel/vulnerabilities/id/ae039144-2c02-4a00-9fff-f4e90a6a8236?source=api-scan
+    - https://www.wordfence.com/threat-intel/vulnerabilities/id/97510125-9f9b-4433-9637-aeee8d3d089a?source=api-scan
   classification:
     cvss-metrics: 
     cvss-score: 

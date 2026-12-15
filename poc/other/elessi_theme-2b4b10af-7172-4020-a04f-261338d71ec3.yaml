@@ -1,15 +1,15 @@
-id: elessi_theme-60ce0009-4893-41f0-b68f-b08d65ea8df5
+id: elessi_theme-2b4b10af-7172-4020-a04f-261338d71ec3
 
 info:
   name: >
-    Elessi - WooCommerce AJAX WordPress Theme - RTL support <= 6.6.4.2 - Unauthenticated Arbitrary File Upload via 'ns_image_upload' File Upload
+    Elessi - WooCommerce AJAX WordPress Theme - RTL support <= 6.6.4.2 - Missing Authorization to Authenticated (Subscriber+) Site Widget Configuration Overwrite via 'nasa_import_widgets_sidebar' AJAX Action
   author: topscoder
-  severity: critical
+  severity: low
   description: >
     
   reference:
     - https://github.com/topscoder/nuclei-wordfence-cve
-    - https://www.wordfence.com/threat-intel/vulnerabilities/id/60ce0009-4893-41f0-b68f-b08d65ea8df5?source=api-scan
+    - https://www.wordfence.com/threat-intel/vulnerabilities/id/2b4b10af-7172-4020-a04f-261338d71ec3?source=api-scan
   classification:
     cvss-metrics: 
     cvss-score: 
@@ -18,7 +18,7 @@ info:
     fofa-query: "wp-content/themes/elessi-theme/"
     google-query: inurl:"/wp-content/themes/elessi-theme/"
     shodan-query: 'http.html:"wp-content/themes/elessi-theme/"'
-  tags: cve,wordpress,wp-theme,elessi-theme,critical,candidate
+  tags: cve,wordpress,wp-theme,elessi-theme,low,candidate
 
 http:
   - method: GET
