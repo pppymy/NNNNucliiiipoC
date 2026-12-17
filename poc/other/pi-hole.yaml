@@ -1,11 +1,13 @@
-id: web_interface
+id: pi-hole
 info:
-  name: web_interface
+  name: pi-hole
   author: cn-kali-team
-  tags: detect,tech,web_interface
+  tags: detect,tech,pi-hole
   severity: info
   metadata:
-    product: web_interface
+    fofa-query:
+    - title="pi-hole"
+    product: pi-hole
     shodan-query:
     - title:"pi-hole"
     vendor: pi-hole
