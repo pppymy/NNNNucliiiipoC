@@ -1,6 +1,6 @@
 # POC 详情统计
 
-> **当前项目 POC 更新时间：**`2026-12-21 07:27`
+> **当前项目 POC 更新时间：**`2026-12-23 07:19`
 
 | ID | 标签      | 数量 | 目录       | 数量 | 严重性   | 数量 |
 |:---| :-------- | :--- | :--------- | :--- | :------- | :--- |
@@ -8,16 +8,16 @@
 | 2 | wordpress | 37551 | other | 27545 | info | 19851 |
 | 3 | wp-plugin | 34858 | auth | 1867 | high | 14002 |
 | 4 | medium | 16352 | wordpress | 1396 | low | 10889 |
-| 1 | cve | 90135 | other | 59781 | medium | 36032 |
-| 2 | wordpress | 83068 | cve | 41957 | low | 31117 |
-| 3 | wp-plugin | 76191 | wordpress | 5752 | high | 27611 |
-| 4 | candidate | 36362 | sql | 5594 | info | 26627 |
-| 5 | low | 28884 | auth | 4776 | critical | 15152 |
-| 6 | medium | 26935 | detect | 2551 | unknown | 124 |
-| 7 | tech | 17749 | microsoft | 2485 | informative | 18 |
-| 8 | detect | 16873 | remote_code_execution | 1519 | hight | 15 |
-| 9 | high | 16180 | web | 1139 | meduim | 6 |
-| 10 | service | 13829 | sql_injection | 959 | cretical | 4 |
+| 1 | cve | 90150 | other | 59783 | medium | 36078 |
+| 2 | wordpress | 83079 | cve | 41990 | low | 31083 |
+| 3 | wp-plugin | 76202 | wordpress | 5752 | high | 27613 |
+| 4 | candidate | 36363 | sql | 5594 | info | 26649 |
+| 5 | low | 28849 | auth | 4778 | critical | 15159 |
+| 6 | medium | 26977 | detect | 2553 | unknown | 123 |
+| 7 | tech | 17763 | microsoft | 2486 | informative | 18 |
+| 8 | detect | 16885 | remote_code_execution | 1519 | hight | 15 |
+| 9 | high | 16176 | web | 1139 | meduim | 6 |
+| 10 | service | 13829 | sql_injection | 960 | cretical | 4 |
 
 **81 个目录，44572 个文件**
 
