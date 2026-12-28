@@ -13925,7 +13925,6 @@
 ./poc/aws/CVE-2026-85351-fv_wordpress_flowplayer-ff826ec2-6cbe-4158-a928-227e9a31b0d3.yaml
 ./poc/aws/CVE-2026-87792-design_scuole_wordpress_theme-c3d808f8-07e7-4dcc-8a64-b0dfd6dbec27.yaml
 ./poc/aws/CVE-2026-8837-wp_iframe_geo_style_for_amazon_affiliates-030d65bb-ec5b-4d26-8f59-5db9a9005ba6.yaml
-./poc/aws/CVE-2026-8893-wp_stripe_express-1a7dbb82-b484-4b86-b8dc-7a1e7291dec2.yaml
 ./poc/aws/CVE-2026-89324-basel_post_types-40a04176-cec2-4723-a5c6-23ca2ea6ef97.yaml
 ./poc/aws/CVE-2026-92549-easy_social_share_buttons3-c296e81d-e6ee-4923-8f85-346a246498a1.yaml
 ./poc/aws/CVE-2026-93904-social_web_suite-7d338b15-ec26-4239-b90a-1ea8d5ba5ce0.yaml
@@ -14142,7 +14141,7 @@
 ./poc/aws/amazon_product_in_a_post_plugin-52e452d4-31ae-4909-a653-4f69b7e1c32a.yaml
 ./poc/aws/amazon_product_in_a_post_plugin-bd9e5654-387e-4fc3-a6eb-2eface298a9c.yaml
 ./poc/aws/amazon_product_in_a_post_plugin-f125f8fc-8f87-417d-9466-481c87412752.yaml
-./poc/aws/amazon_product_price-a7795c3c-17fc-48aa-ae22-cbf6e241275e_1.yaml
+./poc/aws/amazon_product_price-a7795c3c-17fc-48aa-ae22-cbf6e241275e.yaml
 ./poc/aws/amazon_s3_and_cloudfront-2638bb80-7066-45c0-ab74-4ba407d50cae.yaml
 ./poc/aws/amazon_scraper-c956e4c5-bf7e-4ec4-b795-74d477a61694.yaml
 ./poc/aws/amazon_showcase_wordpress_widget-9cebd25f-d2de-40d9-b2ab-a746c817b3ce.yaml
@@ -14365,7 +14364,7 @@
 ./poc/aws/awsm_team-00c44ede-326d-48f5-8c78-fe5d566018f3.yaml
 ./poc/aws/awsom-news-announcement-2a6cd514ec8789fb7610e9479b93337f.yaml
 ./poc/aws/awsom-news-announcement_1.yaml
-./poc/aws/awsom_news_announcement-a38004fe-828f-40bb-9ae7-583642e41dfd_1.yaml
+./poc/aws/awsom_news_announcement-a38004fe-828f-40bb-9ae7-583642e41dfd.yaml
 ./poc/aws/awstats-config-1.yaml
 ./poc/aws/awstats-config-1_1.yaml
 ./poc/aws/awstats-config-2.yaml
@@ -14485,7 +14484,7 @@
 ./poc/aws/cloudtrail-s3-bucket-logging_2.yaml
 ./poc/aws/cm-download-manager-e3b297c6bec277185667d6c49219a581.yaml
 ./poc/aws/cnpj-receitaws.yaml
-./poc/aws/color_your_bar-aec279e9-0469-45c7-a332-2d7151e11639_1.yaml
+./poc/aws/color_your_bar-aec279e9-0469-45c7-a332-2d7151e11639.yaml
 ./poc/aws/column_matic-9dc640c8-3740-4770-b729-fb45ecec2b45.yaml
 ./poc/aws/coming-soon-page-fa3a1d9e5dc50822426ccd234bec2f80.yaml
 ./poc/aws/comment-extra-field-bae476f18c21fa1831ec2307c001f8ce.yaml
@@ -14620,6 +14619,7 @@
 ./poc/aws/ec2-unrestricted-smtp.yaml
 ./poc/aws/ec2-unrestricted-smtp_3.yaml
 ./poc/aws/ec2-unrestricted-ssh.yaml
+./poc/aws/ec2-unrestricted-ssh_3.yaml
 ./poc/aws/ec2-unrestricted-telnet.yaml
 ./poc/aws/ec2-unrestricted-telnet_3.yaml
 ./poc/aws/ecommerce_product_catalog-3513ec24-0b1b-4528-9f89-eee5654e4e98.yaml
@@ -33202,6 +33202,7 @@
 ./poc/cve/CVE-2014-1750.yaml
 ./poc/cve/CVE-2014-1750_2.yaml
 ./poc/cve/CVE-2014-1750_3.yaml
+./poc/cve/CVE-2014-1841.yaml
 ./poc/cve/CVE-2014-1841_1.yaml
 ./poc/cve/CVE-2014-1841_10.yaml
 ./poc/cve/CVE-2014-1841_11.yaml
@@ -64370,6 +64371,7 @@
 ./poc/cve/CVE-2021-3019_2.yaml
 ./poc/cve/CVE-2021-3019_4.yaml
 ./poc/cve/CVE-2021-3019_5.yaml
+./poc/cve/CVE-2021-30203.yaml
 ./poc/cve/CVE-2021-30213-6048.yaml
 ./poc/cve/CVE-2021-30213.yaml
 ./poc/cve/CVE-2021-30213_1.yaml
@@ -73348,6 +73350,7 @@
 ./poc/cve/CVE-2022-29303_2.yaml
 ./poc/cve/CVE-2022-29303_3.yaml
 ./poc/cve/CVE-2022-29303_4.yaml
+./poc/cve/CVE-2022-29316.yaml
 ./poc/cve/CVE-2022-2933-0mk_shortener-3b798c64-3434-427d-b578-5abbdac8cd0e.yaml
 ./poc/cve/CVE-2022-2933-f5e6a7a570f5c7f71a3880029fa4ebf1.yaml
 ./poc/cve/CVE-2022-2933.yaml
@@ -74027,7 +74030,6 @@
 ./poc/cve/CVE-2022-31678.yaml
 ./poc/cve/CVE-2022-31704.yaml
 ./poc/cve/CVE-2022-31706.yaml
-./poc/cve/CVE-2022-31711.yaml
 ./poc/cve/CVE-2022-31793.yaml
 ./poc/cve/CVE-2022-31793_1.yaml
 ./poc/cve/CVE-2022-31793_2.yaml
@@ -93961,7 +93963,6 @@
 ./poc/cve/CVE-2023-40748.yaml
 ./poc/cve/CVE-2023-40749.yaml
 ./poc/cve/CVE-2023-40749_1.yaml
-./poc/cve/CVE-2023-40750.yaml
 ./poc/cve/CVE-2023-40750_1.yaml
 ./poc/cve/CVE-2023-40751.yaml
 ./poc/cve/CVE-2023-40751_1.yaml
@@ -187629,6 +187630,7 @@
 ./poc/nodejs/CVE-2026-75961-nex_forms_express_wp_form_builder-5d132ef1-a538-4be6-9031-2271d421f5bd.yaml
 ./poc/nodejs/CVE-2026-83533-wp_express_checkout-9a860fc9-3ee6-4eb6-9cb3-a14e5de5bb3b.yaml
 ./poc/nodejs/CVE-2026-83537-wp_express_checkout-74df81cd-8cea-4545-86d0-eea2fdf75457.yaml
+./poc/nodejs/CVE-2026-8893-wp_stripe_express-1a7dbb82-b484-4b86-b8dc-7a1e7291dec2.yaml
 ./poc/nodejs/CVE-2026-9017-nex_forms_express_wp_form_builder-0af9df66-8d82-4ae8-85a1-656d8ea40a7a.yaml
 ./poc/nodejs/CVE-2026-90962-webp_express-0e47b7f2-78cb-49b0-96ff-d922b284150e.yaml
 ./poc/nodejs/CVE-2026-93901-optima_express-8ba63df6-ae71-4320-bb82-87d6e17cc47d.yaml
@@ -309974,7 +309976,6 @@
 ./poc/ssh/disable-ssh-forwarding.yaml
 ./poc/ssh/disable-ssh-protocol-1.yaml
 ./poc/ssh/dubnium-sshopenssl-malware-hash.yaml
-./poc/ssh/ec2-unrestricted-ssh_3.yaml
 ./poc/ssh/enable-ssh-privilege-separation.yaml
 ./poc/ssh/eol-openssh-debian.yaml
 ./poc/ssh/eol-openssh-debian_1.yaml
