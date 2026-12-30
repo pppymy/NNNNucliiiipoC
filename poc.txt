@@ -14621,6 +14621,7 @@
 ./poc/aws/ec2-unrestricted-smtp.yaml
 ./poc/aws/ec2-unrestricted-smtp_3.yaml
 ./poc/aws/ec2-unrestricted-ssh.yaml
+./poc/aws/ec2-unrestricted-ssh_3.yaml
 ./poc/aws/ec2-unrestricted-telnet.yaml
 ./poc/aws/ec2-unrestricted-telnet_3.yaml
 ./poc/aws/ecommerce_product_catalog-3513ec24-0b1b-4528-9f89-eee5654e4e98.yaml
@@ -18548,6 +18549,7 @@
 ./poc/cross_site_request_forgery/csrfguard-detect_1.yaml
 ./poc/cross_site_request_forgery/csrfguard-detect_2.yaml
 ./poc/cross_site_request_forgery/csrfguard-detect_3.yaml
+./poc/cross_site_request_forgery/django-debug-exposure-csrf.yaml
 ./poc/cross_site_request_forgery/drupal_module-cloud-csrf_1.yaml
 ./poc/cross_site_request_forgery/hidden-csrf-token.yaml
 ./poc/cross_site_request_forgery/insecure-csrf-token-password-change.yaml
@@ -33203,7 +33205,6 @@
 ./poc/cve/CVE-2014-1750.yaml
 ./poc/cve/CVE-2014-1750_2.yaml
 ./poc/cve/CVE-2014-1750_3.yaml
-./poc/cve/CVE-2014-1841.yaml
 ./poc/cve/CVE-2014-1841_1.yaml
 ./poc/cve/CVE-2014-1841_10.yaml
 ./poc/cve/CVE-2014-1841_11.yaml
@@ -33259,6 +33260,7 @@
 ./poc/cve/CVE-2014-1842_7.yaml
 ./poc/cve/CVE-2014-1842_8.yaml
 ./poc/cve/CVE-2014-1842_9.yaml
+./poc/cve/CVE-2014-1843.yaml
 ./poc/cve/CVE-2014-1843_1.yaml
 ./poc/cve/CVE-2014-1843_10.yaml
 ./poc/cve/CVE-2014-1843_11.yaml
@@ -64372,6 +64374,7 @@
 ./poc/cve/CVE-2021-3019_2.yaml
 ./poc/cve/CVE-2021-3019_4.yaml
 ./poc/cve/CVE-2021-3019_5.yaml
+./poc/cve/CVE-2021-30203.yaml
 ./poc/cve/CVE-2021-30213-6048.yaml
 ./poc/cve/CVE-2021-30213.yaml
 ./poc/cve/CVE-2021-30213_1.yaml
@@ -73350,7 +73353,6 @@
 ./poc/cve/CVE-2022-29303_2.yaml
 ./poc/cve/CVE-2022-29303_3.yaml
 ./poc/cve/CVE-2022-29303_4.yaml
-./poc/cve/CVE-2022-29316.yaml
 ./poc/cve/CVE-2022-2933-0mk_shortener-3b798c64-3434-427d-b578-5abbdac8cd0e.yaml
 ./poc/cve/CVE-2022-2933-f5e6a7a570f5c7f71a3880029fa4ebf1.yaml
 ./poc/cve/CVE-2022-2933.yaml
@@ -74030,6 +74032,7 @@
 ./poc/cve/CVE-2022-31678.yaml
 ./poc/cve/CVE-2022-31704.yaml
 ./poc/cve/CVE-2022-31706.yaml
+./poc/cve/CVE-2022-31711.yaml
 ./poc/cve/CVE-2022-31793.yaml
 ./poc/cve/CVE-2022-31793_1.yaml
 ./poc/cve/CVE-2022-31793_2.yaml
@@ -93963,6 +93966,7 @@
 ./poc/cve/CVE-2023-40748.yaml
 ./poc/cve/CVE-2023-40749.yaml
 ./poc/cve/CVE-2023-40749_1.yaml
+./poc/cve/CVE-2023-40750.yaml
 ./poc/cve/CVE-2023-40750_1.yaml
 ./poc/cve/CVE-2023-40751_1.yaml
 ./poc/cve/CVE-2023-40752.yaml
@@ -148179,6 +148183,7 @@
 ./poc/cve/CVE-2026-102564-anywhere_elementor-15ee70d7-1e55-46a3-9b4c-5b04fa7fea04.yaml
 ./poc/cve/CVE-2026-102565-ba_book_everything-16836d06-e248-4653-bc12-e193e6f9e6bf.yaml
 ./poc/cve/CVE-2026-102657.yaml
+./poc/cve/CVE-2026-102738.yaml
 ./poc/cve/CVE-2026-102764.yaml
 ./poc/cve/CVE-2026-102772-cmb2-338d824c-e99a-48c2-8844-4ca1104b5143.yaml
 ./poc/cve/CVE-2026-102774-suredash-a8b5b389-85f4-4cc5-9796-55b611af7916.yaml
@@ -148827,6 +148832,7 @@
 ./poc/cve/CVE-2026-108073-surecart-e58afab1-90fc-4969-9812-83265a7cf46a.yaml
 ./poc/cve/CVE-2026-108092-blog2social-b394ee3e-fc1c-40b5-b3c5-a9b5e44a7a14.yaml
 ./poc/cve/CVE-2026-1081-set_bulk_post_categories-9503f908-ead2-4c34-89b9-1e2348b90f3c.yaml
+./poc/cve/CVE-2026-108107.yaml
 ./poc/cve/CVE-2026-108123-wp_booking_system-a86fab4a-71ec-4006-96f0-46202de2f389.yaml
 ./poc/cve/CVE-2026-108123.yaml
 ./poc/cve/CVE-2026-108124-wp_post_author-5be69f3a-1639-4572-9873-4715b2946346.yaml
@@ -150120,6 +150126,7 @@
 ./poc/cve/CVE-2026-119634-wp_user_frontend-c747246a-8d3b-4b9f-866a-dece3628cd99.yaml
 ./poc/cve/CVE-2026-119635-groundhogg-2763afc5-0c1c-4557-8638-4d0f61717a7a.yaml
 ./poc/cve/CVE-2026-11964-user_registration-cfa6bc4b-7fc8-40c7-bfca-18410f6cd615.yaml
+./poc/cve/CVE-2026-11964.yaml
 ./poc/cve/CVE-2026-119643-memberfindme-3eba6eb2-ef1b-4819-a95c-43781ae828a8.yaml
 ./poc/cve/CVE-2026-11965-user_registration-4c7b4361-75ac-4f09-9f69-afb5898cff0c.yaml
 ./poc/cve/CVE-2026-11966-user_registration-69347507-b9fe-4334-a428-e874173ddbb8.yaml
@@ -153711,6 +153718,7 @@
 ./poc/cve/CVE-2026-15606-acf_frontend_form_element-e5aa9b71-67e4-4049-8dd4-23b76dbd87bb.yaml
 ./poc/cve/CVE-2026-15609-bridge-0edbb65e-d80c-47b6-875a-7b0d6bec9554.yaml
 ./poc/cve/CVE-2026-15610-chatbot-e905d146-66bf-4d6d-b2f5-fd3f862101af.yaml
+./poc/cve/CVE-2026-156125.yaml
 ./poc/cve/CVE-2026-15644-powerkit-ae04e9f2-0260-44bd-9439-cabf9d00fc2c.yaml
 ./poc/cve/CVE-2026-15645-powerkit-5b33aa60-ac20-42c3-a3ab-b29ddfe2284a.yaml
 ./poc/cve/CVE-2026-15646-brands_for_woocommerce-8fa3bcb9-df3e-4042-a28b-3d09bfebeebc.yaml
@@ -168538,7 +168546,6 @@
 ./poc/debug/django-debug-exposure-7029_1.yaml
 ./poc/debug/django-debug-exposure-7030.yaml
 ./poc/debug/django-debug-exposure-7031.yaml
-./poc/debug/django-debug-exposure-csrf.yaml
 ./poc/debug/django-debug-exposure.yaml
 ./poc/debug/django-debug-toolbar.yaml
 ./poc/debug/django-debug-v2.yaml
@@ -168619,7 +168626,6 @@
 ./poc/debug/mail_debug_for_woocommerce-04419d7c-e74e-4c64-a04e-58fcf9f6059d.yaml
 ./poc/debug/milvus-expr-debug-by-dev-rce.yaml
 ./poc/debug/npm-debug-log.yaml
-./poc/debug/npm-debug-log_1.yaml
 ./poc/debug/php-debug-bar-9504.yaml
 ./poc/debug/php-debug-bar-9505.yaml
 ./poc/debug/php-debug-bar-9506.yaml
@@ -180661,7 +180667,7 @@
 ./poc/ldap/ldap_wp_login_integration_with_active_directory-63412848-6b1f-460a-8776-cd1cc5eb002e.yaml
 ./poc/ldap/lldap-detect.yaml
 ./poc/ldap/newpath_wildapricotpress_add_on_member_directory-0f379d56-c4d6-4a87-82b5-ca9a62a9b319.yaml
-./poc/ldap/phpldap-admin_1.yaml
+./poc/ldap/phpldap-admin.yaml
 ./poc/ldap/phpldapadmin-panel.yaml
 ./poc/ldap/phpldapadmin-xss.yaml
 ./poc/ldap/phpldapadmin.yaml
@@ -187927,6 +187933,7 @@
 ./poc/nodejs/npm-cli-metrics-json_1_1.yaml
 ./poc/nodejs/npm-cli-metrics-json_2.yaml
 ./poc/nodejs/npm-cli-metrics-json_3.yaml
+./poc/nodejs/npm-debug-log_1.yaml
 ./poc/nodejs/npm-log-file-9140.yaml
 ./poc/nodejs/npm-log-file-9141.yaml
 ./poc/nodejs/npm-log-file.yaml
@@ -187940,6 +187947,7 @@
 ./poc/nodejs/npm.yaml
 ./poc/nodejs/npmignore-disclosure.yaml
 ./poc/nodejs/npmjs.yaml
+./poc/nodejs/npmplus.yaml
 ./poc/nodejs/npmrc-authtoken.yaml
 ./poc/nodejs/npmrc-authtoken_1.yaml
 ./poc/nodejs/npmrc-authtoken_3.yaml
@@ -271676,6 +271684,7 @@
 ./poc/other/snillrik_restaurant_menu-5fb52c19-6816-423d-ab3a-6b5b2ff21e03.yaml
 ./poc/other/snipe-it-installer.yaml
 ./poc/other/snipe-it-installer_1.yaml
+./poc/other/snipe-it.yaml
 ./poc/other/snipeit-panel.yaml
 ./poc/other/snipeit-panel_1.yaml
 ./poc/other/snipeit-panel_2.yaml
@@ -283220,6 +283229,7 @@
 ./poc/other/warehouse_cargo-e31ab604-6bcb-461c-a98c-dcef07162fe8.yaml
 ./poc/other/warp-malware.yaml
 ./poc/other/warp-malware_2.yaml
+./poc/other/warpgate-panel.yaml
 ./poc/other/warriorforum.yaml
 ./poc/other/wasabi-phish.yaml
 ./poc/other/waspd.yaml
@@ -289413,6 +289423,7 @@
 ./poc/php/phpnow-works_1.yaml
 ./poc/php/phpnow-works_2.yaml
 ./poc/php/phpnow.yaml
+./poc/php/phpnuxbill.yaml
 ./poc/php/phpoa.yaml
 ./poc/php/phpok.yaml
 ./poc/php/phpopenchat.yaml
@@ -296186,7 +296197,7 @@
 ./poc/sap/sap-igs-detect-10039.yaml
 ./poc/sap/sap-igs-detect-10040.yaml
 ./poc/sap/sap-igs-detect-10041.yaml
-./poc/sap/sap-igs-detect_1.yaml
+./poc/sap/sap-igs-detect.yaml
 ./poc/sap/sap-listconfigfiles-disclosure_1.yaml
 ./poc/sap/sap-listlogfiles-disclosure_1.yaml
 ./poc/sap/sap-logon-error-message.yaml
@@ -296270,7 +296281,6 @@
 ./poc/sap/sap-router_3.yaml
 ./poc/sap/sap-router_4.yaml
 ./poc/sap/sap-router_5.yaml
-./poc/sap/sap-sensitive-information-disclosure.yaml
 ./poc/sap/sap-spartacus-detect.yaml
 ./poc/sap/sap-spartacus-detect_1.yaml
 ./poc/sap/sap-spartacus-detect_2.yaml
@@ -297368,6 +297378,7 @@
 ./poc/sensitive/joomla-sensitive-config.yaml
 ./poc/sensitive/owasp-wstg-athn-06-browser-cache-sensitive.yaml
 ./poc/sensitive/owasp-wstg-conf-03-sensitive-file-extensions.yaml
+./poc/sensitive/sap-sensitive-information-disclosure.yaml
 ./poc/sensitive/sensitive-chinese-words-scanner.yaml
 ./poc/sensitive/sensitive-config-exposure.yaml
 ./poc/sensitive/sensitive-config-files-disclosure.yaml
@@ -309973,7 +309984,6 @@
 ./poc/ssh/disable-ssh-forwarding.yaml
 ./poc/ssh/disable-ssh-protocol-1.yaml
 ./poc/ssh/dubnium-sshopenssl-malware-hash.yaml
-./poc/ssh/ec2-unrestricted-ssh_3.yaml
 ./poc/ssh/enable-ssh-privilege-separation.yaml
 ./poc/ssh/eol-openssh-debian.yaml
 ./poc/ssh/eol-openssh-debian_1.yaml
@@ -312517,9 +312527,9 @@
 ./poc/vmware/vmware-nsx-stream-rce.yaml
 ./poc/vmware/vmware-nsx-stream-rce_1.yaml
 ./poc/vmware/vmware-nsx-stream-rce_1_1.yaml
+./poc/vmware/vmware-operation-manager-log4j.yaml
 ./poc/vmware/vmware-operation-manager-log4j_2.yaml
 ./poc/vmware/vmware-operation-manager-log4j_2_1.yaml
-./poc/vmware/vmware-operation-manager-log4j_3.yaml
 ./poc/vmware/vmware-operation-manager-log4j_5.yaml
 ./poc/vmware/vmware-server-2.yaml
 ./poc/vmware/vmware-site-recovery-manager.yaml
