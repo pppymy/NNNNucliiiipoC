@@ -14621,7 +14621,6 @@
 ./poc/aws/ec2-unrestricted-smtp.yaml
 ./poc/aws/ec2-unrestricted-smtp_3.yaml
 ./poc/aws/ec2-unrestricted-ssh.yaml
-./poc/aws/ec2-unrestricted-ssh_3.yaml
 ./poc/aws/ec2-unrestricted-telnet.yaml
 ./poc/aws/ec2-unrestricted-telnet_3.yaml
 ./poc/aws/ecommerce_product_catalog-3513ec24-0b1b-4528-9f89-eee5654e4e98.yaml
@@ -18549,7 +18548,6 @@
 ./poc/cross_site_request_forgery/csrfguard-detect_1.yaml
 ./poc/cross_site_request_forgery/csrfguard-detect_2.yaml
 ./poc/cross_site_request_forgery/csrfguard-detect_3.yaml
-./poc/cross_site_request_forgery/django-debug-exposure-csrf.yaml
 ./poc/cross_site_request_forgery/drupal_module-cloud-csrf_1.yaml
 ./poc/cross_site_request_forgery/hidden-csrf-token.yaml
 ./poc/cross_site_request_forgery/insecure-csrf-token-password-change.yaml
@@ -55332,7 +55330,6 @@
 ./poc/cve/CVE-2020-24877.yaml
 ./poc/cve/CVE-2020-24881.yaml
 ./poc/cve/CVE-2020-24900.yaml
-./poc/cve/CVE-2020-24901.yaml
 ./poc/cve/CVE-2020-24902.yaml
 ./poc/cve/CVE-2020-24902_1.yaml
 ./poc/cve/CVE-2020-24902_2.yaml
@@ -73353,6 +73350,7 @@
 ./poc/cve/CVE-2022-29303_2.yaml
 ./poc/cve/CVE-2022-29303_3.yaml
 ./poc/cve/CVE-2022-29303_4.yaml
+./poc/cve/CVE-2022-29316.yaml
 ./poc/cve/CVE-2022-2933-0mk_shortener-3b798c64-3434-427d-b578-5abbdac8cd0e.yaml
 ./poc/cve/CVE-2022-2933-f5e6a7a570f5c7f71a3880029fa4ebf1.yaml
 ./poc/cve/CVE-2022-2933.yaml
@@ -93966,8 +93964,8 @@
 ./poc/cve/CVE-2023-40748.yaml
 ./poc/cve/CVE-2023-40749.yaml
 ./poc/cve/CVE-2023-40749_1.yaml
-./poc/cve/CVE-2023-40750.yaml
 ./poc/cve/CVE-2023-40750_1.yaml
+./poc/cve/CVE-2023-40751.yaml
 ./poc/cve/CVE-2023-40751_1.yaml
 ./poc/cve/CVE-2023-40752.yaml
 ./poc/cve/CVE-2023-40752_1.yaml
@@ -144505,6 +144503,7 @@
 ./poc/cve/CVE-2025-5804-case_theme_user-abdd0f26-906f-43ac-9524-d072bb7bbf48.yaml
 ./poc/cve/CVE-2025-5804.yaml
 ./poc/cve/CVE-2025-58044.yaml
+./poc/cve/CVE-2025-58045.yaml
 ./poc/cve/CVE-2025-5805-electron-7192ec68-1903-498b-a142-b3be4c9544b1.yaml
 ./poc/cve/CVE-2025-5807-gwolle_gb-956f86c5-05af-41c3-a779-5b25f62122dd.yaml
 ./poc/cve/CVE-2025-5807.yaml
@@ -168546,6 +168545,7 @@
 ./poc/debug/django-debug-exposure-7029_1.yaml
 ./poc/debug/django-debug-exposure-7030.yaml
 ./poc/debug/django-debug-exposure-7031.yaml
+./poc/debug/django-debug-exposure-csrf.yaml
 ./poc/debug/django-debug-exposure.yaml
 ./poc/debug/django-debug-toolbar.yaml
 ./poc/debug/django-debug-v2.yaml
@@ -168626,6 +168626,7 @@
 ./poc/debug/mail_debug_for_woocommerce-04419d7c-e74e-4c64-a04e-58fcf9f6059d.yaml
 ./poc/debug/milvus-expr-debug-by-dev-rce.yaml
 ./poc/debug/npm-debug-log.yaml
+./poc/debug/npm-debug-log_1.yaml
 ./poc/debug/php-debug-bar-9504.yaml
 ./poc/debug/php-debug-bar-9505.yaml
 ./poc/debug/php-debug-bar-9506.yaml
@@ -187933,7 +187934,6 @@
 ./poc/nodejs/npm-cli-metrics-json_1_1.yaml
 ./poc/nodejs/npm-cli-metrics-json_2.yaml
 ./poc/nodejs/npm-cli-metrics-json_3.yaml
-./poc/nodejs/npm-debug-log_1.yaml
 ./poc/nodejs/npm-log-file-9140.yaml
 ./poc/nodejs/npm-log-file-9141.yaml
 ./poc/nodejs/npm-log-file.yaml
@@ -296281,6 +296281,7 @@
 ./poc/sap/sap-router_3.yaml
 ./poc/sap/sap-router_4.yaml
 ./poc/sap/sap-router_5.yaml
+./poc/sap/sap-sensitive-information-disclosure.yaml
 ./poc/sap/sap-spartacus-detect.yaml
 ./poc/sap/sap-spartacus-detect_1.yaml
 ./poc/sap/sap-spartacus-detect_2.yaml
@@ -297378,7 +297379,6 @@
 ./poc/sensitive/joomla-sensitive-config.yaml
 ./poc/sensitive/owasp-wstg-athn-06-browser-cache-sensitive.yaml
 ./poc/sensitive/owasp-wstg-conf-03-sensitive-file-extensions.yaml
-./poc/sensitive/sap-sensitive-information-disclosure.yaml
 ./poc/sensitive/sensitive-chinese-words-scanner.yaml
 ./poc/sensitive/sensitive-config-exposure.yaml
 ./poc/sensitive/sensitive-config-files-disclosure.yaml
@@ -309984,6 +309984,7 @@
 ./poc/ssh/disable-ssh-forwarding.yaml
 ./poc/ssh/disable-ssh-protocol-1.yaml
 ./poc/ssh/dubnium-sshopenssl-malware-hash.yaml
+./poc/ssh/ec2-unrestricted-ssh_3.yaml
 ./poc/ssh/enable-ssh-privilege-separation.yaml
 ./poc/ssh/eol-openssh-debian.yaml
 ./poc/ssh/eol-openssh-debian_1.yaml
