@@ -1,6 +1,6 @@
 # POC 详情统计
 
-> **当前项目 POC 更新时间：**`2027-01-01 08:24`
+> **当前项目 POC 更新时间：**`2027-01-02 07:47`
 
 | ID | 标签      | 数量 | 目录       | 数量 | 严重性   | 数量 |
 |:---| :-------- | :--- | :--------- | :--- | :------- | :--- |
@@ -8,15 +8,15 @@
 | 2 | wordpress | 37551 | other | 27545 | info | 19851 |
 | 3 | wp-plugin | 34858 | auth | 1867 | high | 14002 |
 | 4 | medium | 16352 | wordpress | 1396 | low | 10889 |
-| 1 | cve | 89475 | other | 59867 | medium | 35520 |
-| 2 | wordpress | 82486 | cve | 39197 | low | 31234 |
-| 3 | wp-plugin | 76215 | wordpress | 8117 | high | 27654 |
-| 4 | candidate | 37883 | sql | 4542 | info | 26654 |
-| 5 | low | 29007 | remote_code_execution | 4115 | critical | 14784 |
+| 1 | cve | 89477 | other | 59868 | medium | 35520 |
+| 2 | wordpress | 82487 | cve | 39197 | low | 31235 |
+| 3 | wp-plugin | 76217 | wordpress | 8117 | high | 27655 |
+| 4 | candidate | 37885 | sql | 4543 | info | 26654 |
+| 5 | low | 29008 | remote_code_execution | 4115 | critical | 14784 |
 | 6 | medium | 26434 | auth | 3140 | unknown | 124 |
 | 7 | tech | 17781 | detect | 2113 | informative | 18 |
 | 8 | detect | 16904 | microsoft | 2101 | hight | 16 |
-| 9 | high | 16306 | web | 1433 | meduim | 9 |
+| 9 | high | 16307 | web | 1436 | meduim | 9 |
 | 10 | service | 13831 | api | 1074 | cretical | 4 |
 
 **81 个目录，44572 个文件**
